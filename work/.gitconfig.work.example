@@ -1,0 +1,10 @@
+# Work-only git settings.
+# Copy this file to ~/.gitconfig.work and edit it locally.
+
+[user]
+	name = Your Work Name
+	email = you@company.com
+
+# Example signing config:
+# [commit]
+# 	gpgsign = true

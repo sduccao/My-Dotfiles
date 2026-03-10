@@ -1,0 +1,7 @@
+# Work-only shell settings.
+# Copy this file to ~/.zshrc.work and edit it locally.
+
+# Example:
+# export GOPRIVATE="github.com/your-company/*"
+# export PATH="$HOME/.local/bin:$PATH"
+# alias croot='cd ~/work/company-repo'
